@@ -1,0 +1,28 @@
+seed: 42
+window: 5
+version: "v1"
+
+data:
+  path: data.csv
+  target_column: target
+  features: null
+  test_size: 0.2
+  shuffle: true
+
+training:
+  model_type: random_forest
+  output_dir: outputs
+  epochs: 100
+  batch_size: 32
+  learning_rate: 0.001
+  early_stopping: true
+  early_stopping_patience: 10
+
+logging:
+  level: INFO
+  save_checkpoints: true
+  checkpoint_freq: 1
+
+docker:
+  enabled: false
+  image: mlops-task:latest

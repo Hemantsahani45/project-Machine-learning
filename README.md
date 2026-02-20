@@ -55,35 +55,77 @@ docker run --rm -v "%cd%":/app mlops-task
   "value": 0.5123,
   "latency_ms": 125,
   "seed": 42,
-  "status": "success"
-}
-```
+  # mlops-task
 
-Note: the actual `rows_processed`, `value`, and `latency_ms` will depend on `data.csv` and your machine.
+  ## Setup Instructions
 
-**Dependencies**
+  ### Install dependencies
 
-- pandas
-- numpy
-- pyyaml
-# mlops-task
+  Run:
 
-Minimal project scaffold created by assistant.
+  ```bash
+  pip install -r requirements.txt
+  ```
 
-## Run
+  ## Local Execution Instructions
 
-Install requirements and run:
+  ### Run locally
 
-```bash
-pip install -r requirements.txt
-python run.py
-```
+  Run the processing script with the example arguments below (the backslash shows a multi-line command):
 
-## Docker
+  ```bash
+  python run.py --input data.csv --config config.yaml \
+    --output metrics.json --log-file run.log
+  ```
 
-Build and run:
+  After a successful run the script will produce `metrics.json`, a processed CSV derived from the output base name (e.g. `metrics_processed.csv`), a stats file (e.g. `metrics_stats.json`), and `run.log`.
 
-```bash
-docker build -t mlops-task .
-docker run --rm mlops-task
-```
+  ## Docker Instructions
+
+  ### Build the Docker image
+
+  ```bash
+  docker build -t mlops-task .
+  ```
+
+  ### Run the container
+
+  ```bash
+  docker run --rm mlops-task
+  ```
+
+  When run in Docker the container will include `data.csv` and `config.yaml`, execute automatically on startup, write `metrics.json` and `run.log` inside the container, print the final metrics to stdout, and exit with code `0` on success.
+
+  ## Expected Output
+
+  The container/script prints the final `metrics.json` structure to stdout. Example visual representation:
+
+  ```json
+  {
+    "version": "v1",
+    "rows_processed": 100,
+    "metric": "signal_rate",
+    "value": 0.5123,
+    "latency_ms": 125,
+    "seed": 42,
+    "status": "success"
+  }
+  ```
+
+  ## Dependencies
+
+  The project requires the following Python packages (also listed in `requirements.txt`):
+
+  - pandas
+  - numpy
+  - pyyaml
+
+  ## Notes
+
+  - To persist output files from the container to the host, mount the current directory into `/app` when running Docker (example for Windows cmd/powershell):
+
+  ```powershell
+  docker run --rm -v "%cd%":/app mlops-task
+  ```
+
+  - If you see Docker daemon errors on Windows, ensure Docker Desktop (WSL2 backend) is installed and running.

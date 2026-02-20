@@ -1,0 +1,187 @@
+2026-02-20 09:57:19,399 - INFO - Job started
+2026-02-20 09:57:19,415 - INFO - Random seed set to 42
+2026-02-20 09:57:19,415 - INFO - Loading data from data.csv
+2026-02-20 09:57:22,063 - INFO - Computing rolling means with window=5
+2026-02-20 09:57:23,152 - INFO - Saving processed data to processed.csv
+2026-02-20 09:58:18,013 - INFO - Computing stats and saving to processed_stats.json
+2026-02-20 09:58:19,964 - INFO - Finished in 60.56 seconds
+2026-02-20 10:07:02,509 - INFO - Job started
+2026-02-20 10:07:02,509 - INFO - Config loaded: seed=42, window=5, version=0.1
+2026-02-20 10:07:05,125 - ERROR - Missing required 'close' column
+2026-02-20 10:08:43,006 - INFO - Job started
+2026-02-20 10:08:43,008 - INFO - Config loaded: seed=42, window=5, version=0.1
+2026-02-20 10:08:45,663 - ERROR - Missing required 'close' column
+2026-02-20 10:49:01,791 - INFO - Job started
+2026-02-20 10:49:01,791 - INFO - Config loaded: seed=42, window=5, version=0.1
+2026-02-20 10:49:04,620 - ERROR - Missing required 'close' column
+2026-02-20 10:52:32,277 - INFO - Job started
+2026-02-20 10:52:32,279 - INFO - Config loaded: seed=42, window=5, version=0.1
+2026-02-20 10:52:35,129 - ERROR - Missing required 'close' column
+2026-02-20 10:53:17,182 - INFO - Job started
+2026-02-20 10:53:17,184 - INFO - Config loaded: seed=42, window=5, version=0.1
+2026-02-20 10:53:19,904 - INFO - Data loaded: 7434399 rows
+2026-02-20 10:53:19,904 - INFO - Computing rolling means with window=5
+2026-02-20 10:53:20,173 - INFO - Rolling mean calculated with window=5
+2026-02-20 10:53:20,200 - INFO - Signals generated
+2026-02-20 10:53:20,273 - INFO - Metrics: signal_rate=0.45894267983195414, rows_processed=7434399
+2026-02-20 10:53:20,274 - INFO - Saving processed data to metrics_processed.csv
+2026-02-20 10:53:55,355 - INFO - Computing stats and saving to metrics_stats.json
+2026-02-20 10:53:56,754 - INFO - Job completed successfully in 3091ms
+2026-02-20 10:53:56,754 - INFO - Finished in 39.57 seconds
+2026-02-20 10:54:28,588 - INFO - Job started
+2026-02-20 10:54:28,591 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 10:54:31,346 - INFO - Data loaded: 7434399 rows
+2026-02-20 10:54:31,346 - INFO - Computing rolling means with window=5
+2026-02-20 10:54:31,554 - INFO - Rolling mean calculated with window=5
+2026-02-20 10:54:31,575 - INFO - Signals generated
+2026-02-20 10:54:31,634 - INFO - Metrics: signal_rate=0.45894267983195414, rows_processed=7434399
+2026-02-20 10:54:31,634 - INFO - Saving processed data to metrics_processed.csv
+2026-02-20 10:55:05,566 - INFO - Computing stats and saving to metrics_stats.json
+2026-02-20 10:55:07,081 - INFO - Job completed successfully in 3045ms
+2026-02-20 10:55:07,081 - INFO - Finished in 38.49 seconds
+2026-02-20 10:55:10,998 - INFO - Job started
+2026-02-20 10:55:11,000 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 10:55:13,798 - INFO - Data loaded: 7434399 rows
+2026-02-20 10:55:13,798 - INFO - Computing rolling means with window=5
+2026-02-20 10:55:14,013 - INFO - Rolling mean calculated with window=5
+2026-02-20 10:55:14,031 - INFO - Signals generated
+2026-02-20 10:55:14,085 - INFO - Metrics: signal_rate=0.45894267983195414, rows_processed=7434399
+2026-02-20 10:55:14,085 - INFO - Saving processed data to metrics_processed.csv
+2026-02-20 10:55:48,579 - INFO - Computing stats and saving to metrics_stats.json
+2026-02-20 10:55:49,858 - INFO - Job completed successfully in 3086ms
+2026-02-20 10:55:49,858 - INFO - Finished in 38.86 seconds
+2026-02-20 10:58:09,290 - INFO - Job started
+2026-02-20 10:58:09,292 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 10:58:12,019 - INFO - Data loaded: 7434399 rows
+2026-02-20 10:58:12,019 - INFO - Computing rolling means with window=5
+2026-02-20 10:58:12,232 - INFO - Rolling mean calculated with window=5
+2026-02-20 10:58:12,254 - INFO - Signals generated
+2026-02-20 10:58:12,310 - INFO - Metrics: signal_rate=0.45894267983195414, rows_processed=7434399
+2026-02-20 10:58:12,310 - INFO - Saving processed data to metrics_processed.csv
+2026-02-20 10:58:47,017 - INFO - Computing stats and saving to metrics_stats.json
+2026-02-20 10:58:48,308 - INFO - Job completed successfully in 3020ms
+2026-02-20 10:58:48,308 - INFO - Finished in 39.02 seconds
+2026-02-20 10:59:18,560 - INFO - Job started
+2026-02-20 10:59:18,562 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 10:59:21,311 - INFO - Data loaded: 7434399 rows
+2026-02-20 10:59:21,311 - INFO - Computing rolling means with window=5
+2026-02-20 10:59:21,524 - INFO - Rolling mean calculated with window=5
+2026-02-20 10:59:21,539 - INFO - Signals generated
+2026-02-20 10:59:21,596 - INFO - Metrics: signal_rate=0.45894267983195414, rows_processed=7434399
+2026-02-20 10:59:21,596 - INFO - Saving processed data to metrics_processed.csv
+2026-02-20 10:59:55,163 - INFO - Computing stats and saving to metrics_stats.json
+2026-02-20 10:59:56,408 - INFO - Job completed successfully in 3036ms
+2026-02-20 10:59:56,408 - INFO - Finished in 37.85 seconds
+2026-02-20 11:00:35,843 - INFO - Job started
+2026-02-20 11:00:35,844 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 11:00:38,586 - INFO - Data loaded: 7434399 rows
+2026-02-20 11:00:38,586 - INFO - Computing rolling means with window=5
+2026-02-20 11:00:38,851 - INFO - Rolling mean calculated with window=5
+2026-02-20 11:00:38,871 - INFO - Signals generated
+2026-02-20 11:00:38,931 - INFO - Metrics: signal_rate=0.45894267983195414, rows_processed=7434399
+2026-02-20 11:00:38,931 - INFO - Saving processed data to metrics_processed.csv
+2026-02-20 11:01:12,678 - INFO - Computing stats and saving to metrics_stats.json
+2026-02-20 11:01:14,068 - INFO - Job completed successfully in 3087ms
+2026-02-20 11:01:14,068 - INFO - Finished in 38.23 seconds
+2026-02-20 11:01:25,029 - INFO - Job started
+2026-02-20 11:01:25,031 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 11:01:27,897 - INFO - Data loaded: 7434399 rows
+2026-02-20 11:01:27,897 - INFO - Computing rolling means with window=5
+2026-02-20 11:01:28,125 - INFO - Rolling mean calculated with window=5
+2026-02-20 11:01:28,142 - INFO - Signals generated
+2026-02-20 11:01:28,205 - INFO - Metrics: signal_rate=0.45894267983195414, rows_processed=7434399
+2026-02-20 11:01:28,205 - INFO - Saving processed data to metrics_processed.csv
+2026-02-20 11:02:01,315 - INFO - Computing stats and saving to metrics_stats.json
+2026-02-20 11:02:02,619 - INFO - Job completed successfully in 3176ms
+2026-02-20 11:02:02,624 - INFO - Finished in 37.59 seconds
+2026-02-20 11:02:12,008 - INFO - Job started
+2026-02-20 11:02:12,010 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 11:02:12,010 - ERROR - Input file not found
+2026-02-20 11:02:23,323 - INFO - Job started
+2026-02-20 11:02:23,326 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 11:02:26,089 - INFO - Data loaded: 7434399 rows
+2026-02-20 11:02:26,089 - INFO - Computing rolling means with window=5
+2026-02-20 11:02:26,302 - INFO - Rolling mean calculated with window=5
+2026-02-20 11:02:26,317 - INFO - Signals generated
+2026-02-20 11:02:26,375 - INFO - Metrics: signal_rate=0.45894267983195414, rows_processed=7434399
+2026-02-20 11:02:26,375 - INFO - Saving processed data to metrics_processed.csv
+2026-02-20 11:03:00,196 - INFO - Computing stats and saving to metrics_stats.json
+2026-02-20 11:03:01,698 - INFO - Job completed successfully in 3052ms
+2026-02-20 11:03:01,698 - INFO - Finished in 38.38 seconds
+2026-02-20 11:04:55,776 - INFO - Job started
+2026-02-20 11:04:55,778 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 11:04:58,499 - INFO - Data loaded: 7434399 rows
+2026-02-20 11:04:58,499 - INFO - Computing rolling means with window=5
+2026-02-20 11:04:58,700 - INFO - Rolling mean calculated with window=5
+2026-02-20 11:04:58,716 - INFO - Signals generated
+2026-02-20 11:04:58,766 - INFO - Metrics: signal_rate=0.45894267983195414, rows_processed=7434399
+2026-02-20 11:04:58,766 - INFO - Saving processed data to metrics_processed.csv
+2026-02-20 11:05:31,936 - INFO - Computing stats and saving to metrics_stats.json
+2026-02-20 11:05:33,180 - INFO - Job completed successfully in 2989ms
+2026-02-20 11:05:33,180 - INFO - Finished in 37.40 seconds
+2026-02-20 11:06:01,158 - INFO - Job started
+2026-02-20 11:06:01,160 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 11:06:03,887 - INFO - Data loaded: 7434399 rows
+2026-02-20 11:06:03,887 - INFO - Computing rolling means with window=5
+2026-02-20 11:06:04,097 - INFO - Rolling mean calculated with window=5
+2026-02-20 11:06:04,118 - INFO - Signals generated
+2026-02-20 11:06:04,174 - INFO - Metrics: signal_rate=0.45894267983195414, rows_processed=7434399
+2026-02-20 11:06:04,174 - INFO - Saving processed data to metrics_processed.csv
+2026-02-20 11:06:38,746 - INFO - Computing stats and saving to metrics_stats.json
+2026-02-20 11:06:40,074 - INFO - Job completed successfully in 3015ms
+2026-02-20 11:06:40,074 - INFO - Finished in 38.92 seconds
+2026-02-20 11:07:52,750 - INFO - Job started
+2026-02-20 11:07:52,752 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 11:07:55,373 - INFO - Data loaded: 7434399 rows
+2026-02-20 11:07:55,373 - INFO - Computing rolling means with window=5
+2026-02-20 11:07:55,578 - INFO - Rolling mean calculated with window=5
+2026-02-20 11:07:55,588 - INFO - Signals generated
+2026-02-20 11:07:55,650 - INFO - Metrics: signal_rate=0.45894267983195414, rows_processed=7434399
+2026-02-20 11:07:55,650 - INFO - Saving processed data to metrics_processed.csv
+2026-02-20 11:08:28,828 - INFO - Computing stats and saving to metrics_stats.json
+2026-02-20 11:08:30,096 - INFO - Job completed successfully in 2900ms
+2026-02-20 11:08:30,096 - INFO - Finished in 37.35 seconds
+2026-02-20 12:19:15,706 - INFO - Job started
+2026-02-20 12:19:15,708 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 12:19:18,973 - INFO - Data loaded: 7434399 rows
+2026-02-20 12:19:18,973 - INFO - Computing rolling means with window=5
+2026-02-20 12:19:19,273 - INFO - Rolling mean calculated with window=5
+2026-02-20 12:19:19,298 - INFO - Signals generated
+2026-02-20 12:19:19,367 - INFO - Metrics: signal_rate=0.45894267983195414, rows_processed=7434399
+2026-02-20 12:19:19,367 - INFO - Saving processed data to metrics_processed.csv
+2026-02-20 12:19:54,083 - INFO - Computing stats and saving to metrics_stats.json
+2026-02-20 12:19:55,630 - INFO - Job completed successfully in 3661ms
+2026-02-20 12:19:55,630 - INFO - Finished in 39.92 seconds
+2026-02-20 12:33:16,820 - INFO - Job started
+2026-02-20 12:33:16,824 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 12:33:20,107 - INFO - Data loaded: 7434399 rows
+2026-02-20 12:33:20,107 - INFO - Computing rolling means with window=5
+2026-02-20 12:33:20,360 - INFO - Rolling mean calculated with window=5
+2026-02-20 12:33:20,385 - INFO - Signals generated
+2026-02-20 12:33:20,454 - INFO - Metrics: signal_rate=0.45894267983195414, rows_processed=7434399
+2026-02-20 12:33:20,454 - INFO - Saving processed data to metrics_processed.csv
+2026-02-20 12:33:54,397 - INFO - Computing stats and saving to metrics_stats.json
+2026-02-20 12:33:55,608 - INFO - Job completed successfully in 3634ms
+2026-02-20 12:33:55,608 - INFO - Finished in 38.79 seconds
+2026-02-20 13:37:22,735 - INFO - Job started
+2026-02-20 13:37:22,737 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 13:37:25,552 - INFO - Data loaded: 7434399 rows
+2026-02-20 13:37:25,552 - INFO - Computing rolling means with window=5
+2026-02-20 13:37:25,769 - INFO - Rolling mean calculated with window=5
+2026-02-20 13:37:25,784 - INFO - Signals generated
+2026-02-20 13:37:25,846 - INFO - Metrics: signal_rate=0.45894267983195414, rows_processed=7434399
+2026-02-20 13:37:25,847 - INFO - Saving processed data to metrics_processed.csv
+2026-02-20 13:38:00,740 - INFO - Computing stats and saving to metrics_stats.json
+2026-02-20 13:38:02,158 - INFO - Job completed successfully in 3111ms
+2026-02-20 13:38:02,158 - INFO - Finished in 39.42 seconds
+2026-02-20 14:04:36,718 - INFO - Job started
+2026-02-20 14:04:36,720 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-20 14:04:39,854 - INFO - Data loaded: 7434399 rows
+2026-02-20 14:04:39,854 - INFO - Computing rolling means with window=5
+2026-02-20 14:04:40,106 - INFO - Rolling mean calculated with window=5
+2026-02-20 14:04:40,130 - INFO - Signals generated
+2026-02-20 14:04:40,197 - INFO - Metrics: signal_rate=0.45894267983195414, rows_processed=7434399
+2026-02-20 14:04:40,197 - INFO - Saving processed data to metrics_processed.csv
+2026-02-20 14:05:16,750 - INFO - Computing stats and saving to metrics_stats.json
+2026-02-20 14:05:18,071 - INFO - Job completed successfully in 3478ms
+2026-02-20 14:05:18,071 - INFO - Finished in 41.35 seconds
